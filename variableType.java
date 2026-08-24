@@ -1,6 +1,6 @@
 public class variableType {
-    public String name;
-    public int marks;
+    public static String name;
+    public static int marks;
  
     public static void main(String[] args) {
         name = "Ben";
